@@ -102,7 +102,7 @@
                                 <!-- 懸停提示遮罩 -->
                                 <div class="absolute inset-0 bg-slate-900/60 rounded-full flex flex-col items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 backdrop-blur-xs">
                                     <i class="fa-solid fa-camera text-xl mb-1"></i>
-                                    <span class="text-xs font-medium tracking-wider">點擊更換照片</span>
+                                    <span class="text-xs font-medium tracking-wider"sauthan.jpg
                                 </div>
                             </div>
                             
